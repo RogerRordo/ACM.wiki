@@ -34,18 +34,18 @@
 	9. 斜率优化
 5. 图
 	1. 拓扑排序
-		1. 拓扑排序邻表
+		1. [拓扑排序](/RogerRordo/ACM/tree/master/Source/2.cpp)
 	2. 割点和桥
 	3. 图的同构
 	4. 最短路
 		1. Dijkstra
-			1. Dijkstra邻表
-			2. Dijkstra邻表+堆
+			1. Dijkstra
+			2. Dijkstra+堆
 		2. Floyd
 			1. Floyd邻矩
 		3. SPFA
-			1. SPFA邻表
-			2. SPFA邻表+SLF+LLL
+			1. SPFA
+			2. SPFA+SLF+LLL
 		4. 差分约束系统
 		5. 第k短路
 	5. 欧拉回路
@@ -66,8 +66,8 @@
 			1. Ford-Fulkerson
 			2. Edmonds Karp
 			3. iSAP
-				1. iSAP邻表有BFS非递归+gap+cur
-				2. iSAP邻表无BFS递归+gap+cur
+				1. iSAP有BFS非递归+gap+cur
+				2. iSAP无BFS递归+gap+cur
 			4. Dinic
 		2. 费用流
 			1. 普通费用流
@@ -84,9 +84,9 @@
 	2. 最小生成树
 		1. Prim
 			1. Prim邻矩
-			2. Prim邻表
+			2. Prim
 			3. Prim邻矩+堆
-			4. Prim邻表+堆
+			4. Prim+堆
 		2. Kruskal
 			1. Kruskal
 		3. 单度限制最小生成树
