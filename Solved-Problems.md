@@ -19,8 +19,8 @@
 |[17](/RogerRordo/ACM/tree/master/Source/17.cpp)	|160811	|[HDU-2196](http://vjudge.net/problem/HDU-2196)	|树的直径, BFS|
 |[18](/RogerRordo/ACM/tree/master/Source/18.cpp)	|160811	|[POJ-2387](http://vjudge.net/problem/POJ-2387)	|SPFA|
 |[19](/RogerRordo/ACM/tree/master/Source/19.cpp)	|160811	|[POJ-2387](http://vjudge.net/problem/POJ-2387)	|SPFA, LLL, SLF|
-|[20](/RogerRordo/ACM/tree/master/Source/20.cpp)	|160812	|[POJ-1273](http://vjudge.net/problem/POJ-1273)	|iSAP, 无DFS, 递归, Gap, Cur|
-|[21](/RogerRordo/ACM/tree/master/Source/21.cpp)	|160812	|[POJ-1273](http://vjudge.net/problem/POJ-1273)	|iSAP, DFS, 非递归, Gap, Cur|
+|[20](/RogerRordo/ACM/tree/master/Source/20.cpp)	|160812	|[POJ-1273](http://vjudge.net/problem/POJ-1273)	|iSAP, 无BFS, 递归, Gap, Cur|
+|[21](/RogerRordo/ACM/tree/master/Source/21.cpp)	|160812	|[POJ-1273](http://vjudge.net/problem/POJ-1273)	|iSAP, BFS, 非递归, Gap, Cur|
 |[22](/RogerRordo/ACM/tree/master/Source/22.cpp)	|160812	|[POJ-1469](http://vjudge.net/problem/POJ-1469)	|匈牙利|
 |[23](/RogerRordo/ACM/tree/master/Source/23.cpp)	|160813	|[CodeForces-706A](http://vjudge.net/problem/CodeForces-706A)	||
 |[24](/RogerRordo/ACM/tree/master/Source/24.cpp)	|160813	|[CodeForces-706B](http://vjudge.net/problem/CodeForces-706B)	||
