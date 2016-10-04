@@ -1,5 +1,3 @@
-#Memo For ACM
-***By Roger***
 ##C++ Syntax
 ###Containers
 ####vector
