@@ -51,5 +51,5 @@ size_type `erase (const value_type& val)`;
  *// [ first, last )*  
  void `clear()`;  
 
-*//In a **map/multimap**,  at() is only declared in **C++11**, but operator[] can be used in any version.*
+*//In a* ***map/multimap****,  at() is only declared in* ***C++11****, but operator[] can be used in any version.*
 ###&lt;cstring&gt;  
