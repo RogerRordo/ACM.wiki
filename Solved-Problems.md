@@ -40,3 +40,4 @@
 |[38](/RogerRordo/ACM/tree/master/Source/38.cpp)	|161002	|[URAL-1162](http://vjudge.net/problem/URAL-1162)	|比赛, SPFA|
 |[39](/RogerRordo/ACM/tree/master/Source/39.cpp)	|161002	|[URAL-1164](http://vjudge.net/problem/URAL-1164)	|比赛|
 |[40](/RogerRordo/ACM/tree/master/Source/40.cpp)	|161003	|[URAL-1159](http://vjudge.net/problem/URAL-1159)	|二分, 几何|
+|[41](/RogerRordo/ACM/tree/master/Source/41.cpp)	|161012	|[HDU-2222](http://vjudge.net/problem/HDU-2222)	|AC自动机|
