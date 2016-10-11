@@ -106,7 +106,7 @@
 	6. 最长重复字串
 	7. 最长公共子串
 	8. Manacher（最长回文子串）
-	9. AC自动机
+	9. [AC自动机](/RogerRordo/ACM/tree/master/Source/41.cpp)
 	10. 后缀自动机
 8. 数学
 	1. 高精度
