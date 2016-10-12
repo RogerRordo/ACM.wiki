@@ -1,4 +1,5 @@
-**`O(~)`表最坏时间复杂度，`O[~]`表平均时间复杂度，~=A +B表A一般为主要复杂度（不能消除）*
+**`O(~)`表最坏时间复杂度，`O[~]`表平均时间复杂度；~=A +B表A一般为主要复杂度（不能消除）；O(~)~O(~)表离线算法时间复杂度*
+**后加“/”表不打算写model*
 ##算法
 1. 二分/
 2. 排序
@@ -53,9 +54,9 @@
 	6. 哈密顿回路
 	7. 匹配
 		1. 二分图匹配
-			1. [匈牙利（最大匹配）](/RogerRordo/ACM/tree/master/Source/22.cpp) `O(VE)`
-			2. HK（最大匹配）
-			3. KM（最优匹配）
+			1. [最大匹配_匈牙利](/RogerRordo/ACM/tree/master/Source/22.cpp) `O(VE)`
+			2. 最大匹配_HK
+			3. 最优匹配_KM
 		2. 一般图匹配
 			1. 带花树开花
 	8. Tarjan（强连通分量）
@@ -84,19 +85,19 @@
 		1. Prim
 			1. [Prim邻矩](/RogerRordo/ACM/tree/master/Source/3.cpp) `O(V^2)`
 			2. Prim
-			3. [Prim邻矩+堆](/RogerRordo/ACM/tree/master/Source/4.cpp) `O()`
+			3. [Prim邻矩+堆](/RogerRordo/ACM/tree/master/Source/4.cpp) `O(V^2)`
 			4. Prim+堆
-		2. [Kruskal](/RogerRordo/ACM/tree/master/Source/5.cpp)
+		2. [Kruskal](/RogerRordo/ACM/tree/master/Source/5.cpp) `O[ElogE +αE]`
 		3. 单度限制最小生成树
 	3. 最小树形图
 	4. 最优比例生成树
 	5. 树的同构
 	6. 树的直径
-		1. [树的直径BFS](/RogerRordo/ACM/tree/master/Source/17.cpp)
-		2. 树的直径树形DP
+		1. [树的直径_BFS](/RogerRordo/ACM/tree/master/Source/17.cpp) `O(N)`
+		2. 树的直径_树形DP
 	7. LCA&RMQ
-		1. [LCA_Tarjan](/RogerRordo/ACM/tree/master/Source/43.cpp)
-		2. [RMQ_ST](/RogerRordo/ACM/tree/master/Source/42.cpp)
+		1. [LCA_Tarjan](/RogerRordo/ACM/tree/master/Source/43.cpp) `O(αN+Q)`
+		2. [RMQ_ST](/RogerRordo/ACM/tree/master/Source/42.cpp) `O(NlogN)~O(1)`
 		3. LCA-RMQ_ST/
 		4. RMQ-LCA_Tarjan/
 		5. RMQ-LCA_±1RMQ
@@ -112,7 +113,7 @@
 	6. 最长重复字串
 	7. 最长公共子串
 	8. Manacher（最长回文子串）
-	9. [AC自动机](/RogerRordo/ACM/tree/master/Source/41.cpp)
+	9. [AC自动机](/RogerRordo/ACM/tree/master/Source/41.cpp) `O()`
 	10. 后缀自动机
 8. 数学
 	1. 高精度
