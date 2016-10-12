@@ -93,9 +93,14 @@
 	6. 树的直径
 		1. [树的直径BFS](/RogerRordo/ACM/tree/master/Source/17.cpp)
 		2. 树的直径树形DP
-	7. LCA（&RMQ）
-		1. Tarjan
-		2. ST
+	7. LCA&RMQ
+		1. LCA_Tarjan
+		2. RMQ_ST
+		3. LCA-RMQ_ST/
+		4. RMQ-LCA_Tarjan/
+		5. RMQ-LCA_±1RMQ
+		6. LCA-±1RMQ
+
 	8. 树链剖分
 7. 字符串
 	1. 字符串Hash
