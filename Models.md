@@ -113,7 +113,7 @@
 	6. 最长重复字串
 	7. 最长公共子串
 	8. Manacher（最长回文子串）
-	9. [AC自动机](/RogerRordo/ACM/tree/master/Source/41.cpp) `O()`
+	9. [AC自动机](/RogerRordo/ACM/tree/master/Source/41.cpp) `O(∑P_i+T)`
 	10. 后缀自动机
 8. 数学
 	1. 高精度
@@ -130,7 +130,7 @@
 	9. 平方剩余
 	10. 离散对数
 	11. N次剩余
-	12. [线性筛素数](/RogerRordo/ACM/tree/master/Source/13.cpp)
+	12. [线性筛素数](/RogerRordo/ACM/tree/master/Source/13.cpp) `O(N)`
 	13. Miller-Rabin素数测试
 	14. 欧拉函数
 	15. 莫比乌斯反演
