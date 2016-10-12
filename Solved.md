@@ -41,3 +41,4 @@
 |[39](/RogerRordo/ACM/tree/master/Source/39.cpp)	|161002	|[URAL-1164](http://vjudge.net/problem/URAL-1164)	|比赛|
 |[40](/RogerRordo/ACM/tree/master/Source/40.cpp)	|161003	|[URAL-1159](http://vjudge.net/problem/URAL-1159)	|二分, 几何|
 |[41](/RogerRordo/ACM/tree/master/Source/41.cpp)	|161012	|[HDU-2222](http://vjudge.net/problem/HDU-2222)	|AC自动机|
+|[42](/RogerRordo/ACM/tree/master/Source/42.cpp)	|161012	|[POJ-3264](http://vjudge.net/problem/POJ-3264)	|RMQ, ST|
