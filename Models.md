@@ -1,3 +1,4 @@
+**`O(~)`表最坏时间复杂度，`O[~]`表平均时间复杂度，~=A +B表A一般为主要复杂度（不能消除）*
 ##算法
 1. 二分/
 2. 排序
@@ -25,7 +26,7 @@
 		6. 分组背包
 		7. 有依赖的背包
 	2. 最长不下降子序列
-	3. 最长公共子序列
+	3. 最长公共子序列/
 	4. 插头DP
 	5. 树形DP/
 	6. 矩阵乘法优化
@@ -33,17 +34,17 @@
 	8. 单调队列优化
 	9. 斜率优化
 5. 图
-	1. [拓扑排序](/RogerRordo/ACM/tree/master/Source/2.cpp)
+	1. [拓扑排序](/RogerRordo/ACM/tree/master/Source/44.cpp) `O(V+E)`
 	2. 割点和桥
 	3. 图的同构
 	4. 最短路
 		1. Dijkstra
-			1. [Dijkstra](/RogerRordo/ACM/tree/master/Source/7.cpp)
-			2. [Dijkstra+堆](/RogerRordo/ACM/tree/master/Source/12.cpp)
-		2. [Floyd](/RogerRordo/ACM/tree/master/Source/6.cpp)
+			1. [Dijkstra](/RogerRordo/ACM/tree/master/Source/7.cpp) `O(V^2 +E)`
+			2. [Dijkstra+堆](/RogerRordo/ACM/tree/master/Source/12.cpp) `O(ElogE +V)`
+		2. [Floyd](/RogerRordo/ACM/tree/master/Source/6.cpp) `O(V^3 +E)`
 		3. SPFA
-			1. [SPFA](/RogerRordo/ACM/tree/master/Source/18.cpp)
-			2. [SPFA+SLF+LLL](/RogerRordo/ACM/tree/master/Source/19.cpp)
+			1. [SPFA](/RogerRordo/ACM/tree/master/Source/18.cpp) `O(VE +V^2)=O(kE)`
+			2. [SPFA+SLF+LLL](/RogerRordo/ACM/tree/master/Source/19.cpp) `O(VE +V^2)=O(kE)`
 		4. 差分约束系统
 		5. 第k短路
 	5. 欧拉回路
@@ -52,7 +53,7 @@
 	6. 哈密顿回路
 	7. 匹配
 		1. 二分图匹配
-			1. [匈牙利（最大匹配）](/RogerRordo/ACM/tree/master/Source/22.cpp)
+			1. [匈牙利（最大匹配）](/RogerRordo/ACM/tree/master/Source/22.cpp) `O(VE)`
 			2. HK（最大匹配）
 			3. KM（最优匹配）
 		2. 一般图匹配
@@ -64,8 +65,8 @@
 			1. Ford-Fulkerson
 			2. Edmonds Karp
 			3. iSAP
-				1. [iSAP有BFS非递归+gap+cur](/RogerRordo/ACM/tree/master/Source/21.cpp)
-				2. [iSAP无BFS递归+gap+cur](/RogerRordo/ACM/tree/master/Source/20.cpp)
+				1. [iSAP有BFS非递归+gap+cur](/RogerRordo/ACM/tree/master/Source/21.cpp) `O(V^2*E)`
+				2. [iSAP无BFS递归+gap+cur](/RogerRordo/ACM/tree/master/Source/20.cpp) `O(V^2*E)`
 			4. Dinic
 		2. 费用流
 			1. 普通费用流
@@ -81,9 +82,9 @@
 	1. 哈夫曼树/
 	2. 最小生成树
 		1. Prim
-			1. [Prim邻矩](/RogerRordo/ACM/tree/master/Source/3.cpp)
+			1. [Prim邻矩](/RogerRordo/ACM/tree/master/Source/3.cpp) `O(V^2)`
 			2. Prim
-			3. [Prim邻矩+堆](/RogerRordo/ACM/tree/master/Source/4.cpp)
+			3. [Prim邻矩+堆](/RogerRordo/ACM/tree/master/Source/4.cpp) `O()`
 			4. Prim+堆
 		2. [Kruskal](/RogerRordo/ACM/tree/master/Source/5.cpp)
 		3. 单度限制最小生成树
