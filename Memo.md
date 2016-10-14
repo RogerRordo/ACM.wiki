@@ -57,3 +57,6 @@ size_type `erase (const value_type& val)`;
 *//In a* ***map/multimap****,  at() is only declared in* ***C++11****, but operator[] can be used in any version.*
 
 ###&lt;cstring&gt;  
+void * `memcpy ( void * destination, const void * source, size_t num )`;  
+int `memcmp ( const void * ptr1, const void * ptr2, size_t num )`;  
+int `strcmp ( const char * str1, const char * str2 )`;  
