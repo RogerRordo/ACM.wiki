@@ -14,10 +14,10 @@ iterator `erase (iterator first, iterator last)`;
  *// [ first, last )*  
 void `clear()`;  
 ####queue
-size_type `size()` const;
-value_type& `front()`;
-void `push (const value_type& val)`;
-void `pop()`;
+size_type `size()` const;  
+value_type& `front()`;  
+void `push (const value_type& val)`;  
+void `pop()`;  
 ####deque
 size_type `size()` const;  
 reference `front()`;  
