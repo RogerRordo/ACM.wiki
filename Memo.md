@@ -60,3 +60,4 @@ size_type `erase (const value_type& val)`;
 void * `memcpy ( void * destination, const void * source, size_t num )`;  
 int `memcmp ( const void * ptr1, const void * ptr2, size_t num )`;  
 int `strcmp ( const char * str1, const char * str2 )`;  
+const char * `strstr ( const char * str1, const char * str2 )`;  
