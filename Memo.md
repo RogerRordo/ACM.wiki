@@ -13,6 +13,11 @@ iterator `erase (iterator position)`;
 iterator `erase (iterator first, iterator last)`;  
  *// [ first, last )*  
 void `clear()`;  
+####queue
+size_type `size()` const;
+value_type& `front()`;
+void `push (const value_type& val)`;
+void `pop()`;
 ####deque
 size_type `size()` const;  
 reference `front()`;  
@@ -50,4 +55,5 @@ size_type `erase (const value_type& val)`;
  void `clear()`;  
 
 *//In a* ***map/multimap****,  at() is only declared in* ***C++11****, but operator[] can be used in any version.*
+
 ###&lt;cstring&gt;  
