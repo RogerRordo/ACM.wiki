@@ -70,3 +70,5 @@ while (~scanf())
 while (scanf()!=EOF)  
 while (gets()!=NULL)  
 while (getchar()!=EOF)  
+####过滤空格/换行
+getchar() 不过滤空格 不过滤换行
