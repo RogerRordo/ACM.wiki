@@ -66,7 +66,7 @@ size_t `strlen ( const char * str )`;
 
 ###Input
 ####判断读入完成
-while (~scanf())
-while (scanf()!=EOF)
-while (gets()!=NULL)
-while (getchar()!=EOF)
+while (~scanf())  
+while (scanf()!=EOF)  
+while (gets()!=NULL)  
+while (getchar()!=EOF)  
