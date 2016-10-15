@@ -1,6 +1,6 @@
-##C++ Syntax
-###Containers
-####vector
+#C++ Syntax
+##Containers
+###vector
 iterator `begin()`;  
 iterator `end()`;  
 size_type `size()` const;  
@@ -13,12 +13,12 @@ iterator `erase (iterator position)`;
 iterator `erase (iterator first, iterator last)`;  
  *// [ first, last )*  
 void `clear()`;  
-####queue
+###queue
 size_type `size()` const;  
 value_type& `front()`;  
 void `push (const value_type& val)`;  
 void `pop()`;  
-####deque
+###deque
 size_type `size()` const;  
 reference `front()`;  
 reference `back()`;  
@@ -27,13 +27,13 @@ void `push_back (const value_type& val)`;
 void `pop_front()`;  
 void `pop_back()`;  
 void `clear()`;  
-####priority_queue
+###priority_queue
 template &lt;class T, class Container = vector&lt;T&gt;, class Compare = less&lt;typename Container::value_type&gt; &gt; class priority_queue;  
 size_type `size()` const;  
 const value_type& `top()` const;  
 void `push (const value_type& val)`;  
 void `pop()`;  
-####set
+###set
 **(similarly in multiset/map/multimap)**  
 template &lt; class T, class Compare = less&lt;T&gt;, class Alloc = allocator&lt;T&gt; &gt; class set;  
 iterator `begin()`;  
@@ -56,7 +56,7 @@ size_type `erase (const value_type& val)`;
 
 *//In a* ***map/multimap****,  at() is only declared in* ***C++11****, but operator[] can be used in any version.*
 
-###&lt;cstring&gt;  
+##&lt;cstring&gt;  
 void * `memcpy ( void * destination, const void * source, size_t num )`;  
 int `memcmp ( const void * ptr1, const void * ptr2, size_t num )`;  
 int `strcmp ( const char * str1, const char * str2 )`;  
@@ -64,11 +64,11 @@ const char * `strstr ( const char * str1, const char * str2 )`;
 void * `memset ( void * ptr, int value, size_t num )`;  
 size_t `strlen ( const char * str )`;  
 
-###Input
-####判断读入完成
+##Input
+###判断读入完成
 while (~scanf())  
 while (scanf()!=EOF)  
 while (gets()!=NULL)  
 while (getchar()!=EOF)  
-####过滤空格/换行
+###过滤空格/换行
 getchar() 不过滤空格 不过滤换行
