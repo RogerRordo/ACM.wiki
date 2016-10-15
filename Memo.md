@@ -63,3 +63,10 @@ int `strcmp ( const char * str1, const char * str2 )`;
 const char * `strstr ( const char * str1, const char * str2 )`;  
 void * `memset ( void * ptr, int value, size_t num )`;  
 size_t `strlen ( const char * str )`;  
+
+###Input
+####判断读入完成
+while (~scanf())
+while (scanf()!=EOF)
+while (gets()!=NULL)
+while (getchar()!=EOF)
