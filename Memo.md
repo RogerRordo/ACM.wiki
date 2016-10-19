@@ -29,6 +29,7 @@ void `pop_back()`;
 void `clear()`;  
 ###priority_queue
 template &lt;class T, class Container = vector&lt;T&gt;, class Compare = less&lt;typename Container::value_type&gt; &gt; class priority_queue;  
+*//默认Compare=less，即为大根堆*
 size_type `size()` const;  
 const value_type& `top()` const;  
 void `push (const value_type& val)`;  
@@ -38,23 +39,23 @@ void `pop()`;
 template &lt; class T, class Compare = less&lt;T&gt;, class Alloc = allocator&lt;T&gt; &gt; class set;  
 iterator `begin()`;  
 iterator `end()`;  
-*//The next of the last*  
+*//end是最后元素的next，即空*  
 size_type `size()` const;  
 iterator `find (const value_type& val)` const;  
-*//Not found->End*  
+*//找不到返回End*  
 size_type `count (const value_type& val)` const;  
-*//0 or 1 but in a **multiset/multimap***  
+*//0/1，除非是**multiset/multimap***  
 iterator `lower_bound (const value_type& val)` const;  
 iterator `upper_bound (const value_type& val)` const;  
-*//The least larger than val*  
+*//大于val的最小一个*  
 pair<iterator,bool> `insert (const value_type& val)`;  
 void `erase (iterator position)`;  
 size_type `erase (const value_type& val)`;  
- void `erase (iterator first, iterator last)`;  
- *// [ first, last )*  
- void `clear()`;  
+void `erase (iterator first, iterator last)`;  
+*// [ first, last )*  
+void `clear()`;  
 
-*//In a* ***map/multimap****,  at() is only declared in* ***C++11****, but operator[] can be used in any version.*
+*//在* ***map/multimap****里，at()只定义在* ***C++11****，但operator[]任用*
 
 ##&lt;cstring&gt;  
 void * `memcpy ( void * destination, const void * source, size_t num )`;  
@@ -70,5 +71,7 @@ while (~scanf())
 while (scanf()!=EOF)  
 while (gets()!=NULL)  
 while (getchar()!=EOF)  
+while (!cin.eof())  
+while (cin>>x)  
 ###过滤空格/换行
 getchar() 不过滤空格 不过滤换行
