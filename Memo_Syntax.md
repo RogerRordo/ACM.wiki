@@ -1,5 +1,6 @@
 #C++ Syntax
 ##Containers
+*//注意很多时候iterator表区间首末时为左闭右开区间*  
 ###vector
 iterator `begin()`;  
 iterator `end()`;  
@@ -11,7 +12,6 @@ void `push_back (const value_type& val)`;
 void `pop_back()`;  
 iterator `erase (iterator position)`;  
 iterator `erase (iterator first, iterator last)`;  
- *// [ first, last )*  
 void `clear()`;  
 ###queue
 size_type `size()` const;  
@@ -52,7 +52,6 @@ pair<iterator,bool> `insert (const value_type& val)`;
 void `erase (iterator position)`;  
 size_type `erase (const value_type& val)`;  
 void `erase (iterator first, iterator last)`;  
-*// [ first, last )*  
 void `clear()`;  
 
 *//在* ***map/multimap****里，at()只定义在* ***C++11****，但operator[]任用*
@@ -67,15 +66,23 @@ const char * `strstr ( const char * str1, const char * str2 )`;
 size_t `strlen ( const char * str )`;  
 
 ##&lt;string&gt;  
-iterator `begin()`;  
-iterator `end()`;  
+*//大部分函数对cstring也有类似对string和char的支持，因篇幅限制只描述后者情况；iterator被认为无太大意义而舍去*  
 size_t `size()` const;  
-char& `operator[] (size_t pos)`;  	
-string& `operator+= (const string& str)`;  	
-string& `operator+= (const char* s)`;  
-string& `operator+= (char c)`;  
-const char* c_str() const;  
-const char* data() const;  
+char& `operator[] (size_t pos)`;  
+*// +, =, +=, ==, !=, <, <=, >, >=都对cstring, char, string支持*  
+string& `insert (size_t pos, const string& str)`;  
+string& `insert (size_t pos, const string& str, size_t subpos, size_t sublen)`;  
+string& `insert (size_t pos, size_t n, char c)`;  
+string& `replace (size_t pos,  size_t len,  const string& str)`;  
+string& `replace (size_t pos,  size_t len,  const string& str,  size_t subpos,  size_t sublen)`;  
+string& `replace (size_t pos,  size_t len,  size_t n, char c)`;  
+string& `erase (size_t pos = 0, size_t len = npos)`;  
+*//改为cstring时subpos为0而不为参数*  
+istream& `getline (istream& is, string& str, char delim)`;  
+istream& `getline (istream& is, string& str)`;  
+string `substr (size_t pos = 0, size_t len = npos)` const;  
+const char* `c_str()` const;  
+const char* `data()` const;  
 *//c_str()后有'\0'而data()没有，但data()效率更高*
 
 ##Input
