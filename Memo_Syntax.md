@@ -58,11 +58,12 @@ void `clear()`;
 *//在* ***map/multimap****里，at()只定义在* ***C++11****，但operator[]任用*
 
 ##&lt;cstring&gt;  
+void * `memset ( void * ptr, int value, size_t num )`;  
 void * `memcpy ( void * destination, const void * source, size_t num )`;  
+char * `strcat ( char * destination, const char * source )`;  
 int `memcmp ( const void * ptr1, const void * ptr2, size_t num )`;  
 int `strcmp ( const char * str1, const char * str2 )`;  
 const char * `strstr ( const char * str1, const char * str2 )`;  
-void * `memset ( void * ptr, int value, size_t num )`;  
 size_t `strlen ( const char * str )`;  
 
 ##Input
