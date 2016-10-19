@@ -39,7 +39,7 @@ void `pop()`;
 template &lt; class T, class Compare = less&lt;T&gt;, class Alloc = allocator&lt;T&gt; &gt; class set;  
 iterator `begin()`;  
 iterator `end()`;  
-*//end是最后元素的next，即空*  
+*//end是最后元素的下一个，即空*  
 size_type `size()` const;  
 iterator `find (const value_type& val)` const;  
 *//找不到返回End*  
@@ -65,6 +65,18 @@ int `memcmp ( const void * ptr1, const void * ptr2, size_t num )`;
 int `strcmp ( const char * str1, const char * str2 )`;  
 const char * `strstr ( const char * str1, const char * str2 )`;  
 size_t `strlen ( const char * str )`;  
+
+##&lt;string&gt;  
+iterator `begin()`;  
+iterator `end()`;  
+size_t `size()` const;  
+char& `operator[] (size_t pos)`;  	
+string& `operator+= (const string& str)`;  	
+string& `operator+= (const char* s)`;  
+string& `operator+= (char c)`;  
+const char* c_str() const;  
+const char* data() const;  
+*//c_str()后有'\0'而data()没有，但data()效率更高*
 
 ##Input
 ###判断读入完成
