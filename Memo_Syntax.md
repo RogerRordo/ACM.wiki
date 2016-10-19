@@ -35,14 +35,14 @@ const value_type& `top()` const;
 void `push (const value_type& val)`;  
 void `pop()`;  
 ###set
-**(similarly in multiset/map/multimap)**  
+*// /multiset/map/multimap 类似*  
 template &lt; class T, class Compare = less&lt;T&gt;, class Alloc = allocator&lt;T&gt; &gt; class set;  
 iterator `begin()`;  
 iterator `end()`;  
 *//end是最后元素的下一个，即空*  
 size_type `size()` const;  
 iterator `find (const value_type& val)` const;  
-*//找不到返回End*  
+*//找不到返回end()*  
 size_type `count (const value_type& val)` const;  
 *//0/1，除非是* ***multiset/multimap***  
 iterator `lower_bound (const value_type& val)` const;  
@@ -53,8 +53,22 @@ void `erase (iterator position)`;
 size_type `erase (const value_type& val)`;  
 void `erase (iterator first, iterator last)`;  
 void `clear()`;  
-
 *//在* ***map/multimap****里，at()只定义在* ***C++11****，但operator[]任用*
+###unordered_set
+*// 仅**C++11**! iterator被认为无太大意义而舍去*
+template &lt; class Key, class Hash = hash&lt;Key&gt;, class Pred = equal_to&lt;Key&gt;, class Alloc = allocator&lt;Key&gt; &gt; class unordered_set;   
+size_type `size()` const noexcept;  
+iterator `find ( const key_type& k )`;  
+size_type `count ( const key_type& k )` const;  
+*//0/1*  
+pair<iterator,bool> `insert ( const value_type& val )`;  
+size_type `erase ( const key_type& k )`;  
+void `clear()` noexcept;  
+size_type `bucket_count()` const noexcept;  
+float `load_factor()` const noexcept;  
+float `max_load_factor()` const noexcept;  
+void `max_load_factor ( float z )`;  
+void `rehash ( size_type n )`;  
 
 ##&lt;cstring&gt;  
 void * `memset ( void * ptr, int value, size_t num )`;  
