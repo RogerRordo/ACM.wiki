@@ -75,3 +75,4 @@ while (!cin.eof())
 while (cin>>x)  
 ###过滤空格/换行
 getchar() 不过滤空格 不过滤换行
+scanf("%s") 遇到空格就停  
