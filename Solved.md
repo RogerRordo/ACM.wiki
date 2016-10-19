@@ -44,3 +44,8 @@
 |[42](/RogerRordo/ACM/tree/master/Source/42.cpp)	|161012	|[POJ-3264](http://vjudge.net/problem/POJ-3264)	|RMQ, ST|
 |[43](/RogerRordo/ACM/tree/master/Source/43.cpp)	|161012	|[HDU-2586](http://vjudge.net/problem/HDU-2586)	|LCA, LCA_Tarjan|
 |[44](/RogerRordo/ACM/tree/master/Source/44.cpp)	|161012	|[HDU-1285](http://vjudge.net/problem/HDU-1285)	|拓扑排序, 堆|
+|[45](/RogerRordo/ACM/tree/master/Source/45.cpp)	|161016	|[POJ-1002](http://vjudge.net/problem/POJ-1002)	||
+|[46](/RogerRordo/ACM/tree/master/Source/46.cpp)	|161016	|[URAL-1032](http://vjudge.net/problem/URAL-1032)	|鸽舍原理|
+|[47](/RogerRordo/ACM/tree/master/Source/47.cpp)	|161016	|[UVA-1061](http://vjudge.net/problem/UVA-1061)	|字符串处理|
+|[48](/RogerRordo/ACM/tree/master/Source/48.cpp)	|161016	|[CodeForces-617C](http://vjudge.net/problem/CodeForces-617C)	|贪心|
+|[49](/RogerRordo/ACM/tree/master/Source/49.cpp)	|161016	|[URAL-1146](http://vjudge.net/problem/URAL-1146)	|DP|
