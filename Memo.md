@@ -29,7 +29,7 @@ void `pop_back()`;
 void `clear()`;  
 ###priority_queue
 template &lt;class T, class Container = vector&lt;T&gt;, class Compare = less&lt;typename Container::value_type&gt; &gt; class priority_queue;  
-*//默认Compare=less，即为大根堆*
+*//默认Compare=less，即为大根堆*  
 size_type `size()` const;  
 const value_type& `top()` const;  
 void `push (const value_type& val)`;  
@@ -44,7 +44,7 @@ size_type `size()` const;
 iterator `find (const value_type& val)` const;  
 *//找不到返回End*  
 size_type `count (const value_type& val)` const;  
-*//0/1，除非是**multiset/multimap***  
+*//0/1，除非是* ***multiset/multimap***  
 iterator `lower_bound (const value_type& val)` const;  
 iterator `upper_bound (const value_type& val)` const;  
 *//大于val的最小一个*  
