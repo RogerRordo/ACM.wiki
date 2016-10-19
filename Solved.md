@@ -49,3 +49,4 @@
 |[47](/RogerRordo/ACM/tree/master/Source/47.cpp)	|161016	|[UVA-1061](http://vjudge.net/problem/UVA-1061)	|莫腿26题, 字符串处理|
 |[48](/RogerRordo/ACM/tree/master/Source/48.cpp)	|161016	|[CodeForces-617C](http://vjudge.net/problem/CodeForces-617C)	|莫腿26题, 贪心|
 |[49](/RogerRordo/ACM/tree/master/Source/49.cpp)	|161016	|[URAL-1146](http://vjudge.net/problem/URAL-1146)	|莫腿26题, DP|
+|[50](/RogerRordo/ACM/tree/master/Source/50.cpp)	|161019	|[HDU-3007](http://vjudge.net/problem/HDU-3007)	|几何, 最小圆覆盖|
