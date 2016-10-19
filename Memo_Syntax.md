@@ -70,6 +70,8 @@ size_t `strlen ( const char * str )`;
 size_t `size()` const;  
 char& `operator[] (size_t pos)`;  
 *// +, =, +=, ==, !=, <, <=, >, >=都对cstring, char, string支持*  
+istream& `getline (istream& is, string& str, char delim)`;  
+istream& `getline (istream& is, string& str)`;  
 string& `insert (size_t pos, const string& str)`;  
 string& `insert (size_t pos, const string& str, size_t subpos, size_t sublen)`;  
 string& `insert (size_t pos, size_t n, char c)`;  
@@ -78,8 +80,12 @@ string& `replace (size_t pos,  size_t len,  const string& str,  size_t subpos,  
 string& `replace (size_t pos,  size_t len,  size_t n, char c)`;  
 string& `erase (size_t pos = 0, size_t len = npos)`;  
 *//改为cstring时subpos为0而不为参数*  
-istream& `getline (istream& is, string& str, char delim)`;  
-istream& `getline (istream& is, string& str)`;  
+size_t `find (const string& str, size_t pos = 0)` const;  
+size_t `find (char c, size_t pos = 0)` const;  
+size_t `rfind (const string& str, size_t pos = npos)` const;  
+size_t `rfind (char c, size_t pos = npos)` const;  
+*//只找pos开始或pos之前开始的*  
+*//找不到返回npos=-1*  
 string `substr (size_t pos = 0, size_t len = npos)` const;  
 const char* `c_str()` const;  
 const char* `data()` const;  
