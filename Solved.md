@@ -50,3 +50,5 @@
 |[48](/RogerRordo/ACM/tree/master/Source/48.cpp)	|161016	|[CodeForces-617C](http://vjudge.net/problem/CodeForces-617C)	|莫腿26题, 贪心|
 |[49](/RogerRordo/ACM/tree/master/Source/49.cpp)	|161016	|[URAL-1146](http://vjudge.net/problem/URAL-1146)	|莫腿26题, DP|
 |[50](/RogerRordo/ACM/tree/master/Source/50.cpp)	|161019	|[HDU-3007](http://vjudge.net/problem/HDU-3007)	|几何, 最小圆覆盖|
+|[51](/RogerRordo/ACM/tree/master/Source/51.cpp)	|161020	|[UVA-12086](http://vjudge.net/problem/UVA-12086)	|树状数组|
+|[52](/RogerRordo/ACM/tree/master/Source/52.cpp)	|161020	|[HDU-1556](http://vjudge.net/problem/HDU-1556)	|树状数组|
