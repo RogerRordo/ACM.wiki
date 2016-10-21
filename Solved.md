@@ -52,3 +52,9 @@
 |[50](/RogerRordo/ACM/tree/master/Source/50.cpp)	|161019	|[HDU-3007](http://vjudge.net/problem/HDU-3007)	|几何, 最小圆覆盖|
 |[51](/RogerRordo/ACM/tree/master/Source/51.cpp)	|161020	|[UVA-12086](http://vjudge.net/problem/UVA-12086)	|树状数组|
 |[52](/RogerRordo/ACM/tree/master/Source/52.cpp)	|161020	|[HDU-1556](http://vjudge.net/problem/HDU-1556)	|树状数组|
+|[53](/RogerRordo/ACM/tree/master/Source/53.cpp)	|161021	|[URAL-1224](http://vjudge.net/problem/URAL-1224)	|比赛|
+|[54](/RogerRordo/ACM/tree/master/Source/54.cpp)	|161021	|[URAL-1225](http://vjudge.net/problem/URAL-1225)	|比赛|
+|[55](/RogerRordo/ACM/tree/master/Source/55.cpp)	|161021	|[URAL-1226](http://vjudge.net/problem/URAL-1226)	|比赛, 字符串处理|
+|[56](/RogerRordo/ACM/tree/master/Source/56.cpp)	|161021	|[URAL-1227](http://vjudge.net/problem/URAL-1227)	|比赛, DFS|
+|[57](/RogerRordo/ACM/tree/master/Source/57.cpp)	|161021	|[URAL-1228](http://vjudge.net/problem/URAL-1228)	|比赛|
+|[58](/RogerRordo/ACM/tree/master/Source/58.cpp)	|161021	|[URAL-1229](http://vjudge.net/problem/URAL-1229)	|比赛, 匈牙利|
