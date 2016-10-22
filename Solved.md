@@ -59,3 +59,4 @@
 |[57](/RogerRordo/ACM/tree/master/Source/57.cpp)	|161021	|[URAL-1228](http://vjudge.net/problem/URAL-1228)	|比赛|
 |[58](/RogerRordo/ACM/tree/master/Source/58.cpp)	|161021	|[URAL-1229](http://vjudge.net/problem/URAL-1229)	|比赛, 匈牙利|
 |[59](/RogerRordo/ACM/tree/master/Source/59.cpp)	|161022	|[POJ-3468](http://vjudge.net/problem/POJ-3468)	|线段树|
+|[60](/RogerRordo/ACM/tree/master/Source/60.cpp)	|161023	|[POJ-2104](http://vjudge.net/problem/POJ-2104)	|主席树, 区间k大|
