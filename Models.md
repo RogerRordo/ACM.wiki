@@ -133,13 +133,12 @@
 		3. 左偏树
 		4. 配对堆
 	4. 树状数组
-		1. 区间和改点求段_树状数组
-		2. 区间和改段求点_树状数组
+		1. [区间和改点求段_树状数组](/RogerRordo/ACM/tree/master/Source/51.cpp) `O(NlogN+QlogN)`
+		2. [区间和改段求点_树状数组](/RogerRordo/ACM/tree/master/Source/52.cpp) `O(NlogN+QlogN)`
 		3. 区间和改段求段_树状数组
 		4. 二维树状数组 
 	5. 线段树
-		1. 普通线段树
-		2. ZKW线段树
+		1. [区间和_线段树](/RogerRordo/ACM/tree/master/Source/59.cpp) `O(NlogN+QlogN)`
 	6. 平衡树
 		1. 二项堆
 		2. 平衡树
