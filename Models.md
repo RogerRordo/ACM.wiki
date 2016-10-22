@@ -1,5 +1,5 @@
 #Models
-**`O(~)`表最坏时间复杂度，`O[~]`表平均时间复杂度；~=A +B表A一般为主要复杂度（不能消除）；O(~)~O(~)表离线算法时间复杂度*  
+**这里的时间复杂度一般而言为最坏时间复杂度，即不作严格区分；快排由于使用频繁也用O(~)表平均时间复杂度；~=A +B表A一般为主要复杂度（不能消除）；O(~)~O(~)表离线算法时间复杂度*  
 **后加“/”表不打算写model*
   
 1. 二分/
@@ -91,7 +91,7 @@
 			2. Prim
 			3. [Prim邻矩+堆](/RogerRordo/ACM/tree/master/Source/4.cpp) `O(V^2)`
 			4. Prim+堆
-		2. [Kruskal](/RogerRordo/ACM/tree/master/Source/5.cpp) `O[ElogE +αE]`
+		2. [Kruskal](/RogerRordo/ACM/tree/master/Source/5.cpp) `O(ElogE +αE)`
 		3. 单度限制最小生成树
 	3. 最小树形图
 	4. 最优比例生成树
@@ -149,10 +149,11 @@
 	8. 后缀树
 	9. k-d Tree
 	9. 复合数据结构
-		1. 区间K大主席树
-		2. 线段树套线段树
-		3. 线段树套平衡树
-		4. 平衡树套线段树
+		1. [区间k大无修改_主席树](/RogerRordo/ACM/tree/master/Source/60.cpp) `O(NlogN+QlogN)`
+		2. 区间k大有修改_树状数组套主席树
+		3. 线段树套线段树
+		4. 线段树套平衡树
+		5. 平衡树套线段树
 9. 数学
 	1. 高精度
 		1. FFT
@@ -184,7 +185,7 @@
 		1. 普通BSGS
 		2. 扩展BSGS
 10. 几何
-	1. [最小圆覆盖](/RogerRordo/ACM/tree/master/Source/50.cpp) `O[N]`
+	1. [最小圆覆盖](/RogerRordo/ACM/tree/master/Source/50.cpp) `O(N)`
 	2. 半平面交
 	3. 凸包
 	4. pick定理
