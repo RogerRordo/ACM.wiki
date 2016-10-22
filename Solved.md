@@ -58,3 +58,4 @@
 |[56](/RogerRordo/ACM/tree/master/Source/56.cpp)	|161021	|[URAL-1227](http://vjudge.net/problem/URAL-1227)	|比赛, DFS|
 |[57](/RogerRordo/ACM/tree/master/Source/57.cpp)	|161021	|[URAL-1228](http://vjudge.net/problem/URAL-1228)	|比赛|
 |[58](/RogerRordo/ACM/tree/master/Source/58.cpp)	|161021	|[URAL-1229](http://vjudge.net/problem/URAL-1229)	|比赛, 匈牙利|
+|[59](/RogerRordo/ACM/tree/master/Source/59.cpp)	|161022	|[POJ-3468](http://vjudge.net/problem/POJ-3468)	|线段树|
