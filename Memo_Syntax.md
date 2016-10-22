@@ -46,8 +46,8 @@ iterator `find (const value_type& val)` const;
 size_type `count (const value_type& val)` const;  
 *//0/1，除非是* ***multiset/multimap***  
 iterator `lower_bound (const value_type& val)` const;  
+*//大于等于val的最小一个*  
 iterator `upper_bound (const value_type& val)` const;  
-*//大于val的最小一个*  
 pair<iterator,bool> `insert (const value_type& val)`;  
 void `erase (iterator position)`;  
 size_type `erase (const value_type& val)`;  
