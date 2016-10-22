@@ -105,6 +105,11 @@ const char* `c_str()` const;
 const char* `data()` const;  
 *//c_str()后有'\0'而data()没有，但data()效率更高*
 
+##&lt;algorithm&gt;  
+random_shuffle  
+lower_bound  
+unique  
+
 ##Input
 ###判断读入完成
 while (~scanf())  
