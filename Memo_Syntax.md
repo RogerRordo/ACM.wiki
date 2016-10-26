@@ -14,7 +14,7 @@ iterator `erase (iterator position)`;
 iterator `erase (iterator first, iterator last)`;  
 void `clear()`;  
 
-//sort(v.begin(),v.end());可以实现排序  
+*//sort(v.begin(),v.end());可以实现排序*  
 ###queue
 size_type `size()` const;  
 value_type& `front()`;  
