@@ -107,18 +107,35 @@ const char* `c_str()` const;
 const char* `data()` const;  
 *//c_str()后有'\0'而data()没有，但data()效率更高*
 
-##&lt;algorithm&gt;  
+##&lt;algorithm&gt;  待整理
 random_shuffle  
 lower_bound  
 unique  
 
-##Input
+##&lt;iostream&gt;  
+istream& `get (char& c)`;  
+istream& `get (char* s, streamsize n)`;  
+istream& `get (char* s, streamsize n, char delim)`;  
+istream& `getline (char* s, streamsize n )`;  
+istream& `getline (char* s, streamsize n, char delim )`;  
+*//get保留终止符而getline不保留*  
+istream& `read (char* s, streamsize n)`;  
+istream& `ignore (streamsize n = 1, int delim = EOF)`;  
+int `peek()`;  
+istream& `putback (char c)`;  
+streampos `tellg()`;
+istream& `seekg (streampos pos)`;  
+*//t=cin.tellg();...;cin.seekg(t);*  
+bool `eof()` const;
+*//while (!cin.eof(...))*  
+
+##Input待整理
 ###判断读入完成
 while (~scanf())  
 while (scanf()!=EOF)  
 while (gets()!=NULL)  
 while (getchar()!=EOF)  
-while (!cin.eof())  
+
 while (cin>>x)  
 ###过滤空格/换行
 getchar() 不过滤空格 不过滤换行  
