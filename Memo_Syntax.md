@@ -138,12 +138,12 @@ streamsize `precision (streamsize prec)`;
 *//cout.precision(...); cout<<...;*  
 *//此处为精度，若设置fixed，则为小数点后保留位数*  
 *//对于以下，e.g. cout<<dec<<...;*  
-*//除scientific和进制外，对应为其前加no*  
+*//以下三个相对的为其前加no*  
 ios_base& `uppercase (ios_base& str)`;  
 ios_base& `showpos (ios_base& str)`;  
 ios_base& `showpoint (ios_base& str)`;  
+*//以下两个的取消，应用cout.unsetf(ios_base::floatfield);*  
 ios_base& `scientific (ios_base& str)`;  
-*//取消应用cout.unsetf(ios_base::floatfield);*  
 ios_base& `fixed (ios_base& str)`;  
 ios_base& `dec (ios_base& str)`;  
 ios_base& `hex (ios_base& str)`;  
