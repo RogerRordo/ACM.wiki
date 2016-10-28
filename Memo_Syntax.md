@@ -113,6 +113,7 @@ lower_bound
 unique  
 
 ##&lt;iostream&gt;  
+###Input
 istream& `get (char& c)`;  
 istream& `get (char* s, streamsize n)`;  
 istream& `get (char* s, streamsize n, char delim)`;  
@@ -124,10 +125,29 @@ istream& `ignore (streamsize n = 1, int delim = EOF)`;
 int `peek()`;  
 istream& `putback (char c)`;  
 streampos `tellg()`;
+*//用long long存*  
 istream& `seekg (streampos pos)`;  
 *//t=cin.tellg();...;cin.seekg(t);*  
-bool `eof()` const;
+*//cin.seekg(t);*  
+bool `eof()` const;  
 *//while (!cin.eof(...))*  
+###Output
+fmtflags `setf (fmtflags fmtfl)`;  
+void `unsetf (fmtflags mask)`;  
+streamsize `precision (streamsize prec)`;  
+*//cout.precision(...); cout<<...;*  
+*//此处为精度，若设置fixed，则为小数点后保留位数*  
+*//对于以下，e.g. cout<<dec<<...;*  
+*//除scientific和进制外，对应为其前加no*  
+ios_base& `uppercase (ios_base& str)`;  
+ios_base& `showpos (ios_base& str)`;  
+ios_base& `showpoint (ios_base& str)`;  
+ios_base& `scientific (ios_base& str)`;  
+*//取消应用cout.unsetf(ios_base::floatfield);*  
+ios_base& `fixed (ios_base& str)`;  
+ios_base& `dec (ios_base& str)`;  
+ios_base& `hex (ios_base& str)`;  
+ios_base& `oct (ios_base& str)`;  
 
 ##Input待整理
 ###判断读入完成
