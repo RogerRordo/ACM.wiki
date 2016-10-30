@@ -60,3 +60,11 @@
 |[58](/RogerRordo/ACM/tree/master/Source/58.cpp)	|161021	|[URAL-1229](http://vjudge.net/problem/URAL-1229)	|比赛, 匈牙利|
 |[59](/RogerRordo/ACM/tree/master/Source/59.cpp)	|161022	|[POJ-3468](http://vjudge.net/problem/POJ-3468)	|线段树|
 |[60](/RogerRordo/ACM/tree/master/Source/60.cpp)	|161023	|[POJ-2104](http://vjudge.net/problem/POJ-2104)	|主席树, 区间k大|
+|[61](/RogerRordo/ACM/tree/master/Source/61.cpp)	|161028	|[CodeForces-732A](http://vjudge.net/problem/CodeForces-732A)	|比赛|
+|[62](/RogerRordo/ACM/tree/master/Source/62.cpp)	|161028	|[CodeForces-732B](http://vjudge.net/problem/CodeForces-732B)	|比赛|
+|[63](/RogerRordo/ACM/tree/master/Source/63.cpp)	|161028	|[CodeForces-732C](http://vjudge.net/problem/CodeForces-732C)	|比赛|
+|[64](/RogerRordo/ACM/tree/master/Source/64.cpp)	|161028	|[CodeForces-732D](http://vjudge.net/problem/CodeForces-732D)	|比赛, 二分|
+|[65](/RogerRordo/ACM/tree/master/Source/65.cpp)	|161028	|[URAL-1274](http://vjudge.net/problem/URAL-1274)	|比赛|
+|[66](/RogerRordo/ACM/tree/master/Source/66.cpp)	|161028	|[URAL-1279](http://vjudge.net/problem/URAL-1279)	|比赛|
+|[67](/RogerRordo/ACM/tree/master/Source/67.cpp)	|161028	|[URAL-1280](http://vjudge.net/problem/URAL-1280)	|比赛, 拓扑排序|
+|[68](/RogerRordo/ACM/tree/master/Source/68.cpp)	|161028	|[URAL 1282](http://vjudge.net/problem/URAL 1282)	|比赛, DFS|
