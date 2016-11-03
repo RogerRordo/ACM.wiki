@@ -67,4 +67,5 @@
 |[65](/RogerRordo/ACM/tree/master/Source/65.cpp)	|161028	|[URAL-1274](http://vjudge.net/problem/URAL-1274)	|比赛|
 |[66](/RogerRordo/ACM/tree/master/Source/66.cpp)	|161028	|[URAL-1279](http://vjudge.net/problem/URAL-1279)	|比赛|
 |[67](/RogerRordo/ACM/tree/master/Source/67.cpp)	|161028	|[URAL-1280](http://vjudge.net/problem/URAL-1280)	|比赛, 拓扑排序|
-|[68](/RogerRordo/ACM/tree/master/Source/68.cpp)	|161028	|[URAL 1282](http://vjudge.net/problem/URAL 1282)	|比赛, DFS|
+|[68](/RogerRordo/ACM/tree/master/Source/68.cpp)	|161028	|[URAL-1282](http://vjudge.net/problem/URAL-1282)	|比赛, DFS|
+|[69](/RogerRordo/ACM/tree/master/Source/69.cpp)	|161104	|[HDU-4773](http://vjudge.net/problem/HDU-4773)	|几何|
