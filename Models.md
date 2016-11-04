@@ -62,7 +62,7 @@
 			3. 最优匹配_KM
 		2. 一般图匹配
 			1. 带花树开花
-	8. 强连通分量_Tarjan
+	8. [强连通分量_Tarjan](/RogerRordo/ACM/tree/master/Source/70.cpp) `O(V+E)`
 	9. 2-SAT
 	10. 网络流
 		1. 最大流
