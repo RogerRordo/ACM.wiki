@@ -70,3 +70,4 @@
 |[68](/RogerRordo/ACM/tree/master/Source/68.cpp)	|161028	|[URAL-1282](http://vjudge.net/problem/URAL-1282)	|比赛, DFS|
 |[69](/RogerRordo/ACM/tree/master/Source/69.cpp)	|161104	|[HDU-4773](http://vjudge.net/problem/HDU-4773)	|几何|
 |[70](/RogerRordo/ACM/tree/master/Source/70.cpp)	|161104	|[POJ-2186](http://vjudge.net/problem/POJ-2186)	|强连通_Tarjan|
+|[71](/RogerRordo/ACM/tree/master/Source/71.cpp)	|161104	|[CodeForces-732F](http://vjudge.net/problem/CodeForces-732F)	|强连通_Tarjan, DFS|
