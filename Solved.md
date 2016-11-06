@@ -71,3 +71,10 @@
 |[69](/RogerRordo/ACM/tree/master/Source/69.cpp)	|161104	|[HDU-4773](http://vjudge.net/problem/HDU-4773)	|几何|
 |[70](/RogerRordo/ACM/tree/master/Source/70.cpp)	|161104	|[POJ-2186](http://vjudge.net/problem/POJ-2186)	|强连通_Tarjan|
 |[71](/RogerRordo/ACM/tree/master/Source/71.cpp)	|161104	|[CodeForces-732F](http://vjudge.net/problem/CodeForces-732F)	|强连通_Tarjan, DFS|
+|[72](/RogerRordo/ACM/tree/master/Source/72.cpp)	|161105	|[URAL-1500](http://vjudge.net/problem/URAL-1500)	|比赛, 状态压缩, DFS|
+|[73](/RogerRordo/ACM/tree/master/Source/73.cpp)	|161105	|[URAL-1501](http://vjudge.net/problem/URAL-1501)	|比赛, DP|
+|[74](/RogerRordo/ACM/tree/master/Source/74.cpp)	|161105	|[URAL-1502](http://vjudge.net/problem/URAL-1502)	|比赛|
+|[75](/RogerRordo/ACM/tree/master/Source/75.cpp)	|161105	|[URAL-1506](http://vjudge.net/problem/URAL-1506)	|比赛|
+|[76](/RogerRordo/ACM/tree/master/Source/76.cpp)	|161105	|[URAL-1507](http://vjudge.net/problem/URAL-1507)	|比赛, 矩阵乘法|
+|[77](/RogerRordo/ACM/tree/master/Source/77.cpp)	|161105	|[URAL-1510](http://vjudge.net/problem/URAL-1510)	|比赛|
+|[78](/RogerRordo/ACM/tree/master/Source/78.cpp)	|161106	|[URAL-1503](http://vjudge.net/problem/URAL-1503)	|数学, 二分|
