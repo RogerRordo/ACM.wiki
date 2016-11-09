@@ -78,3 +78,5 @@
 |[76](/RogerRordo/ACM/tree/master/Source/76.cpp)	|161105	|[URAL-1507](http://vjudge.net/problem/URAL-1507)	|比赛, 矩阵乘法|
 |[77](/RogerRordo/ACM/tree/master/Source/77.cpp)	|161105	|[URAL-1510](http://vjudge.net/problem/URAL-1510)	|比赛|
 |[78](/RogerRordo/ACM/tree/master/Source/78.cpp)	|161106	|[URAL-1503](http://vjudge.net/problem/URAL-1503)	|数学, 二分|
+|[79](/RogerRordo/ACM/tree/master/Source/79.cpp)	|161109	|[CODEVS-3119](http://codevs.cn/problem/3119/)	|数学, 高精度开方|
+|[80](/RogerRordo/ACM/tree/master/Source/80.cpp)	|161109	|[HDU-5973](http://vjudge.net/problem/HDU-5973)	|数学, 高精度开方, 威佐夫博弈|
