@@ -2,6 +2,10 @@
 **这里的时间复杂度一般而言为最坏时间复杂度，即不作严格区分；快排由于使用频繁也用O(~)表平均时间复杂度；~=A +B表A一般为主要复杂度（不能消除）；O(~)~O(~)表离线算法时间复杂度*  
 **后加“/”表不打算写model*
   
+0. 母版
+	1. [一般](/RogerRordo/ACM/tree/master/Source/template.cpp)
+	2. [高精度](/RogerRordo/ACM/tree/master/Source/template_highprecision.cpp)
+	3. [几何](/RogerRordo/ACM/tree/master/Source/template_geometry.cpp)
 1. 二分/
 2. 排序
 	1. 快排
