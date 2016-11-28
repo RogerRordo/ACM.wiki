@@ -82,3 +82,4 @@
 |[80](/RogerRordo/ACM/tree/master/Source/80.cpp)	|161109	|[HDU-5973](http://vjudge.net/problem/HDU-5973)	|数学, 高精度开方, 威佐夫博弈|
 |[81](/RogerRordo/ACM/tree/master/Source/81.cpp)	|161122	|[HDU-1258](http://vjudge.net/problem/POJ-1258)	|Prim|
 |[82](/RogerRordo/ACM/tree/master/Source/82.cpp)	|161122	|[POJ-1258](http://vjudge.net/problem/POJ-1258)	|Prim, 堆|
+|[83](/RogerRordo/ACM/tree/master/Source/83.cpp)	|161129	|[POJ-3974](http://vjudge.net/problem/POJ-3974)	|最长回文子串, Manacher|
