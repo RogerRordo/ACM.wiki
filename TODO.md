@@ -1,7 +1,3 @@
-0. 母版
-	1. [一般](/RogerRordo/ACM/tree/master/Source/template.cpp)
-	2. [高精度](/RogerRordo/ACM/tree/master/Source/template_highprecision.cpp)
-	3. [几何](/RogerRordo/ACM/tree/master/Source/template_geometry.cpp)
 1. 二分/
 2. 排序
 	1. 快排
